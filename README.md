@@ -95,3 +95,8 @@ For internal reference only. Always confirm doses and orders with Narges and fol
 3. Upload both files to GitHub (and `sw.js` the first time).
 
 Phones that open the app check `version.json`. If it differs from the version they are running, a banner appears with an Update button. The version also shows at the bottom of the page.
+
+
+## Look
+
+Version 2026-12-30.1 restyles the app after Bedside Ref with the same Drip Docx colors and fonts: a black cover card with a droplet ornament, soft rounded cards, icon callouts, dark header bars on the Calculator and Access tabs, and a floating tab bar.
